@@ -19,18 +19,9 @@ export default function AboutSection() {
             </h2>
             <p className="font-medium text-base text-secondary max-w-xl lg:text-lg text-justify">
               I am Yadi Apriyadi, a Fullstack Developer with more than 3 year
-              experience and the Founder of{" "}
-              <a
-                href="https://www.creativity-jannah-studio.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 thickness-link"
-              >
-                Creativity Jannah Studio
-              </a>
-              . I am a hard worker with experience building simple web
+              experience. I am a hard worker with experience building simple web
               applications to complex web applications. With this experience I
-              have succeeded in creating website-based applications such as
+              have succeeded in creating website based applications such as
               e-commerce applications, student data management applications,
               etc.
             </p>
