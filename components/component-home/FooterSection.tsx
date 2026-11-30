@@ -21,8 +21,8 @@ export default function FooterSection() {
           <div className="pt-24 lg:px-8 px-4 self-end text-white">
             <div className="flex justify-end mb-5">
               {/* These icon by icon8 https://icons8.com */}
-              <YoutubeIcon />
-              <InstagramIcon />
+              {/* <YoutubeIcon />
+              <InstagramIcon /> */}
               <LinkedInIcon />
               <GithubIcon />
             </div>
