@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowLeft, RotateCcw } from "lucide-react";
 import Link from "next/link";
 
 export default function ErrorPage({
@@ -9,26 +10,28 @@ export default function ErrorPage({
   reset: () => void;
 }) {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center px-4 text-center bg-white">
-      <p className="font-bold uppercase text-primary text-xl mb-2">Error</p>
-      <h1 className="font-bold text-dark text-3xl sm:text-4xl mb-4">
+    <main className="flex min-h-dvh flex-col items-center justify-center px-6 text-center">
+      <p className="font-mono text-xs tracking-widest text-accent uppercase">Error</p>
+      <h1 className="mt-4 text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
         Something went wrong
       </h1>
-      <p className="font-medium text-base text-secondary max-w-md mb-8">
+      <p className="mt-3 max-w-md text-base text-muted">
         An unexpected error occurred while loading this page.
       </p>
-      <div className="flex flex-wrap items-center justify-center gap-4">
+      <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
         <button
           type="button"
           onClick={() => reset()}
-          className="text-base font-semibold text-white bg-primary py-3 px-8 rounded-full hover:shadow-md hover:opacity-80 hover:shadow-teal-400 transition duration-300 ease-in-out"
+          className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-foreground transition-opacity hover:opacity-90"
         >
+          <RotateCcw size={16} aria-hidden="true" />
           Try Again
         </button>
         <Link
           href="/"
-          className="text-base font-semibold text-dark py-3 px-8 rounded-full border border-slate-300 hover:border-primary hover:text-primary transition duration-300 ease-in-out"
+          className="inline-flex items-center gap-2 rounded-full border border-border-strong bg-surface px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-foreground/40"
         >
+          <ArrowLeft size={16} aria-hidden="true" />
           Back to Home
         </Link>
       </div>

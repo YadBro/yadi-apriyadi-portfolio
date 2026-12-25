@@ -4,6 +4,38 @@ All notable changes to this project are documented in this file.
 
 ---
 
+## [4.0.0] — 2026-12-25
+
+### Modern Technical Minimalism Redesign & CV v5 (2026) Alignment
+
+Complete visual and interactive redesign inspired by Linear / Vercel / Raycast aesthetics, built with `framer-motion` (`15.0.3`), `lucide-react` (`1.96.0`), Tailwind CSS v4 semantic tokens, and content aligned strictly with `CV - YADI APRIYADI v5 - 2026.pdf`.
+
+### Added
+- **Design System & Theming**: Dark mode default (`#09090B` background, `#111114` surface, `#27272A` borders, `#10B981` emerald accent) with smooth View-Transition Light/Dark toggle and no-FOUC pre-paint theme script.
+- **Typography & Micro-details**: `Inter` + `JetBrains Mono` via `next/font/google`, subtle dot-grid background, film grain overlay, scroll progress bar, and floating glassmorphic pill navbar with `layoutId` active-section indicator.
+- **Accessibility**: Wrapped application in `<MotionConfig reducedMotion="user">`, added skip-to-content link, focus-trapped project case-study modal, proper ARIA labels, and safe-area mobile spacing.
+- **Typed Content Layer**: Centralized all portfolio data in `data/profile.ts`, `data/experience.ts`, `data/projects.ts`, `data/skills.ts`, and `data/certifications.ts` with shared types in `types/content.ts`.
+- **Interactive Sections**:
+  - **Hero**: Masked staggered headline reveal, animated role switcher, desktop cursor spotlight, magnetic CTAs (`View Projects` + `Download CV` linked to `/cv.pdf`), and pulsing availability pill.
+  - **About (Bento Grid)**: 2026 summary, animated stats counters, tech focus pill cloud, one-click Copy Email button with toast feedback, and education card — all with pointer-tracking spotlight border glows.
+  - **Experience Timeline**: Scroll-linked filling vertical line (`useScroll` + `useSpring`) with expandable impact details (`AnimatePresence`) for PT Dokumen Paket Ekspres (TLX), PT GITS Indonesia, and PT Millenia Solusi Informatika.
+  - **Projects Showcase**: Animated `layoutId` filter tabs (`All`, `Commercial`, `Open Source`, `Archive`), 3D tilt cards, and accessible Case Study Modal (problem, role, stack, outcomes, links).
+  - **Skills & Certifications**: Dual-row infinite marquee (pause on hover), 6-category grid (`Frontend`, `Mobile`, `Backend`, `AI/ML & Cloud`, `Databases`, `Tools`), featured **AWS AI Academy 2026** cards with clickable **Copy Credential ID** badges (`MRZMVWKQ3ZYQ`, `JMZVLO21QXN9`, `6RPNO7844X2M`, `72ZDMJE8JZYW`), and **Desa Inggris Bandung** training.
+  - **Contact & Footer**: Validated `mailto:` contact form with loading state and animated success view, plus safe-area Scroll-to-Top button.
+- **SEO & Open Graph**: Updated metadata, Schema.org `Person` JSON-LD (aligned with CV v5), and added dynamic `app/opengraph-image.tsx`.
+- **CV Asset**: Copied `CV - YADI APRIYADI v5 - 2026.pdf` to `public/cv.pdf` for clean download URLs.
+
+### Changed
+- Migrated `next/image` `priority` prop to Next.js 16 `preload` prop.
+- Prioritized commercial projects (`TLX`, `JRku Partner`, `JIEP & PPID JIEP`, `JIEP Record Center`, `PintarEdu LMS & Mobile`, `PNM CMS`), open-source (`exposql-queries`), and moved bootcamp/static tasks into `Archive`.
+- Fixed legacy typos (`"I'am"` → `"I'm"`, `"Maintanance"` → `"Maintenance"`, `"debungging"` → `"debugging"`, `"TansactackQuery"` → `"TanStack Query"`, `"expostsql-queries"` → `"exposql-queries"` in display labels).
+
+### Removed
+- Removed all game development / Roblox / Lua / Heroku / Creativity Jannah Studio references, components, and unused assets (`roblox-competitions.png`, `beaconcream-escape-2.webp`, `CJS-Team.png`, `yb_fanart.png`, `components/component-icon/`).
+- Removed obsolete legacy components (`components/component-home/`, `components/BlobBackground.tsx`, `components/PortfolioItem.tsx`, `lib/portfolio-data.tsx`, `types/portfolio.ts`).
+
+---
+
 ## [3.0.0] — 2026-11-07
 
 ### Full Technical Modernization (Next.js 16, React 19, App Router, Tailwind CSS v4)

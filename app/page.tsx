@@ -1,48 +1,31 @@
-import HeaderSection from "@/components/component-home/HeaderSection";
-import HeroSection from "@/components/component-home/HeroSection";
-import AboutSection from "@/components/component-home/AboutSection";
-import PortfolioSection from "@/components/component-home/PortfolioSection";
-import SkillsSection from "@/components/component-home/SkillsSection";
-import AchievementSection from "@/components/component-home/AchievementSection";
-import ContactSection from "@/components/component-home/ContactSection";
-import FooterSection from "@/components/component-home/FooterSection";
+import Footer from "@/components/layout/Footer";
+import Navbar from "@/components/layout/Navbar";
+import ScrollProgress from "@/components/layout/ScrollProgress";
+import ScrollToTop from "@/components/layout/ScrollToTop";
+import About from "@/components/sections/About";
+import Certifications from "@/components/sections/Certifications";
+import Contact from "@/components/sections/Contact";
+import Experience from "@/components/sections/Experience";
+import Hero from "@/components/sections/Hero";
+import Projects from "@/components/sections/Projects";
+import Skills from "@/components/sections/Skills";
 
 export default function HomePage() {
   return (
-    <div className="overflow-x-hidden">
-      {/* Header Section Start */}
-      <HeaderSection />
-      {/* Header Section End */}
-
-      <main>
-        {/* Hero Section Start */}
-        <HeroSection />
-        {/* Hero Section End */}
-
-        {/* About Section Start */}
-        <AboutSection />
-        {/* About Section End */}
-
-        {/* Portfolio Section Start */}
-        <PortfolioSection />
-        {/* Portfolio Section End */}
-
-        {/* Skills Section Start */}
-        <SkillsSection />
-        {/* Skills Section End */}
-
-        {/* Achievement Section Start */}
-        <AchievementSection />
-        {/* Achievement Section End */}
-
-        {/* Contact Section Start */}
-        <ContactSection />
-        {/* Contact Section End */}
+    <>
+      <ScrollProgress />
+      <Navbar />
+      <main id="main" className="overflow-x-clip">
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Skills />
+        <Certifications />
+        <Contact />
       </main>
-
-      {/* Footer Section Start */}
-      <FooterSection />
-      {/* Footer Section End */}
-    </div>
+      <Footer />
+      <ScrollToTop />
+    </>
   );
 }

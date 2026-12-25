@@ -1,6 +1,6 @@
 {
   "name": "portofolio-2024",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
   "engines": {
     "node": ">=22.0.0"
@@ -13,6 +13,8 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "framer-motion": "15.0.3",
+    "lucide-react": "1.96.0",
     "next": "16.4.5",
     "react": "19.3.1",
     "react-dom": "19.3.1"
