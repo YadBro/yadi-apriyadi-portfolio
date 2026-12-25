@@ -44,7 +44,7 @@ export default function About() {
           id="about-title"
           index="01"
           label="About"
-          title="Engineering products end to end — web, mobile & cloud."
+          title="Engineering products end to end web, mobile & cloud."
         />
 
         <div className="grid gap-4 md:grid-cols-6 lg:grid-cols-12">

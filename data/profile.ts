@@ -16,9 +16,9 @@ export const profile: Profile = {
   cvUrl: "/cv.pdf",
   cvFileName: "CV - YADI APRIYADI v5 - 2026.pdf",
   shortIntro:
-    "I build and ship production web apps, cross-platform mobile apps, and internal operational systems — from stakeholder requirements to UAT-ready releases.",
+    "I build and ship production web apps, cross-platform mobile apps, and internal operational systems from stakeholder requirements to UAT-ready releases.",
   summary:
-    "Full-Stack and Mobile Developer with 3+ years of commercial experience across software houses and logistics businesses. I deliver multi-client projects with React Native, React, Next.js, Vue, Laravel, Node.js, and relational databases — translating non-technical requirements into production software. In 2026 I completed the AWS AI Academy (Dicoding × AWS Scholarship), adding Python, machine learning pipelines, AWS cloud fundamentals, and spec-driven AI-assisted development to my toolkit.",
+    "Full-Stack and Mobile Developer with 3+ years of commercial experience across software houses and logistics businesses. I deliver multi-client projects with React Native, React, Next.js, Vue, Laravel, Node.js, and relational databases translating non-technical requirements into production software. In 2026 I completed the AWS AI Academy (Dicoding × AWS Scholarship), adding Python, machine learning pipelines, AWS cloud fundamentals, and spec-driven AI-assisted development to my toolkit.",
   stats: [
     { value: 3, suffix: "+", label: "Years Experience" },
     { value: 5, suffix: "+", label: "Commercial Clients" },

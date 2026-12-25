@@ -58,7 +58,7 @@ export const skillCategories: SkillCategory[] = [
     id: "cloud",
     title: "AI/ML & Cloud",
     icon: "cloud",
-    description: "AWS AI Academy 2026 — ML pipelines, GenAI & cloud basics.",
+    description: "AWS AI Academy 2026 ML pipelines, GenAI & cloud basics.",
     skills: [
       { name: "Machine Learning" },
       { name: "Scikit-Learn" },

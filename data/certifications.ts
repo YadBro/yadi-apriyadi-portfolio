@@ -8,7 +8,14 @@ export const awsAcademy = {
   program: "Dicoding × AWS Scholarship",
   level: "Level Dasar & Pemula",
   completed: "December 2026",
-  focus: ["Kiro AI", "Agentic AI", "Python", "Machine Learning", "AWS Cloud", "Generative AI"],
+  focus: [
+    "Kiro AI",
+    "Agentic AI",
+    "Python",
+    "Machine Learning",
+    "AWS Cloud",
+    "Generative AI",
+  ],
 };
 
 export const awsCertifications: Certification[] = [
@@ -53,7 +60,7 @@ export const otherCertifications: Certification[] = [
   { title: "Belajar Docker untuk Pemula", issuer: "Codepolitan" },
   { title: "Belajar MongoDB untuk Pemula", issuer: "Codepolitan" },
   {
-    title: "Digital Skill Fair 7.0 — Web Development",
+    title: "Digital Skill Fair 7.0 - Web Development",
     issuer: "Dibimbing × Telkomsigma",
   },
 ];

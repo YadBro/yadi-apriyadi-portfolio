@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const SITE_URL = profile.siteUrl;
-const TITLE = `${profile.name} — Full-Stack & Mobile Developer`;
+const TITLE = `${profile.name} - Full-Stack & Mobile Developer`;
 const DESCRIPTION =
   "Portfolio of Yadi Apriyadi, a Full-Stack & Mobile Developer from Cimahi, Indonesia with 3+ years of commercial experience in React, Next.js, React Native, Vue, Laravel, Node.js, and AWS AI-assisted development.";
 
@@ -145,8 +145,14 @@ export default function RootLayout({
         >
           Skip to content
         </a>
-        <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 bg-dot-grid" />
-        <div aria-hidden="true" className="grain pointer-events-none fixed inset-0 z-[60]" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed inset-0 -z-10 bg-dot-grid"
+        />
+        <div
+          aria-hidden="true"
+          className="grain pointer-events-none fixed inset-0 z-[60]"
+        />
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

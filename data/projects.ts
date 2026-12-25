@@ -16,8 +16,8 @@ export const projects: Project[] = [
     summary:
       "Internal operational platform and CMS supporting daily courier and logistics workflows.",
     problem:
-      "A fast-moving logistics business needed better operational tracking and administrative efficiency across its daily courier workflows — without an in-house technology team.",
-    role: "Full-Stack Developer — gathered requirements with the business owner and operational staff, then designed, built, and maintained features end to end.",
+      "A fast-moving logistics business needed better operational tracking and administrative efficiency across its daily courier workflows without an in-house technology team.",
+    role: "Full-Stack Developer gathered requirements with the business owner and operational staff, then designed, built, and maintained features end to end.",
     stack: [
       "Laravel",
       "PHP",
@@ -52,7 +52,7 @@ export const projects: Project[] = [
       "Partner dashboard for PT Jasa Raharja's JRku ecosystem, built to client specifications.",
     problem:
       "PT Jasa Raharja needed a responsive partner-facing dashboard whose UI matched detailed client specifications.",
-    role: "Freelance Frontend Developer — engineered frontend modules, new features, bug fixes, and improvements.",
+    role: "Freelance Frontend Developer engineered frontend modules, new features, bug fixes, and improvements.",
     stack: [
       "Next.js",
       "React",
@@ -93,7 +93,7 @@ export const projects: Project[] = [
       "Rebuilt PT JIEP's corporate website and its public information portal (PPID) as modern Nuxt 3 sites.",
     problem:
       "PT JIEP's main corporate site and its PPID public information portal needed to be rebuilt into fresh, modern websites.",
-    role: "Frontend Developer — rebuilt every page element of both sites with Vue 3 and Nuxt 3.",
+    role: "Frontend Developer rebuilt every page element of both sites with Vue 3 and Nuxt 3.",
     stack: [
       "Vue 3",
       "Nuxt 3",
@@ -126,10 +126,10 @@ export const projects: Project[] = [
     category: "Commercial",
     client: "PT JIEP · via PT Millenia Solusi Informatika",
     summary:
-      "Records-management admin and customer portals — feature development and debugging.",
+      "Records-management admin and customer portals feature development and debugging.",
     problem:
       "The Record Center admin and customer portals needed new records workflows and ongoing stabilization.",
-    role: "Frontend Developer — built features such as Pemusnahan (records destruction) and Otorisasi (authorization), plus debugging.",
+    role: "Frontend Developer built features such as Pemusnahan (records destruction) and Otorisasi (authorization), plus debugging.",
     stack: ["Vue 2", "JavaScript", "Vuelidate", "Bootstrap", "Axios"],
     outcomes: [
       "Delivered the Pemusnahan and Otorisasi feature flows.",
@@ -155,10 +155,10 @@ export const projects: Project[] = [
     category: "Commercial",
     client: "PintarEdu",
     summary:
-      "Learning management system for schools — web V1 maintenance, V2 rebuild, and a React Native mobile app.",
+      "Learning management system for schools web V1 maintenance, V2 rebuild, and a React Native mobile app.",
     problem:
       "PintarEdu needed its V1 LMS maintained, its student portal rebuilt as a V2 with more features, and a mobile app for students.",
-    role: "Web & Mobile Developer — maintained the React V1, rebuilt the student portal in Nuxt 3, and built the React Native app.",
+    role: "Web & Mobile Developer maintained the React V1, rebuilt the student portal in Nuxt 3, and built the React Native app.",
     stack: [
       "React",
       "Redux",
@@ -197,10 +197,10 @@ export const projects: Project[] = [
     category: "Commercial",
     client: "PT Permodalan Nasional Madani",
     summary:
-      "Content management for PNM's corporate website — features, fixes, and improvements.",
+      "Content management for PNM's corporate website features, fixes, and improvements.",
     problem:
       "PNM's corporate website CMS needed new features and ongoing quality improvements.",
-    role: "Frontend Developer — new features, bug fixing, and improvements on the Next.js CMS.",
+    role: "Frontend Developer new features, bug fixing, and improvements on the Next.js CMS.",
     stack: ["Next.js", "React", "JavaScript", "Tailwind CSS"],
     outcomes: [
       "Implemented new CMS features.",
@@ -222,10 +222,10 @@ export const projects: Project[] = [
     category: "Open Source",
     client: "npm package",
     summary:
-      "My first npm package — an Eloquent-style query module for PostgreSQL in Express.js.",
+      "My first npm package an Eloquent-style query module for PostgreSQL in Express.js.",
     problem:
       "Writing raw PostgreSQL queries in Express.js felt verbose compared to Laravel's Eloquent ORM.",
-    role: "Author & maintainer — designed the API, implemented it, and published it to npm.",
+    role: "Author & maintainer designed the API, implemented it, and published it to npm.",
     stack: ["JavaScript", "Node.js", "Express.js", "PostgreSQL"],
     outcomes: [
       "Published and publicly available on the npm registry.",
@@ -250,7 +250,8 @@ export const projects: Project[] = [
     title: "Waysbeans",
     category: "Archive",
     client: "Dumbways.id bootcamp",
-    summary: "Full-stack e-commerce web app built during the Dumbways.id bootcamp.",
+    summary:
+      "Full-stack e-commerce web app built during the Dumbways.id bootcamp.",
     problem:
       "Bootcamp capstone: build a complete coffee e-commerce experience with real-time features.",
     role: "Full-Stack Developer (bootcamp task).",
@@ -276,7 +277,8 @@ export const projects: Project[] = [
     category: "Archive",
     client: "Dumbways.id bootcamp",
     summary: "React Native mobile app built as a Dumbways.id bootcamp task.",
-    problem: "Bootcamp task: build a cross-platform mobile app consuming a REST API.",
+    problem:
+      "Bootcamp task: build a cross-platform mobile app consuming a REST API.",
     role: "Mobile Developer (bootcamp task).",
     stack: ["React Native", "JavaScript", "Axios"],
     outcomes: ["Cross-platform mobile app integrated with a REST API."],
@@ -296,7 +298,7 @@ export const projects: Project[] = [
   },
   {
     id: "jewel",
-    title: "Jewel — Landing Page",
+    title: "Jewel Landing Page",
     category: "Archive",
     client: "freeCodeCamp challenge",
     summary:
@@ -305,8 +307,12 @@ export const projects: Project[] = [
       "freeCodeCamp challenge: build a responsive landing page without any framework.",
     role: "Frontend Developer (static task).",
     stack: ["HTML", "CSS", "JavaScript"],
-    outcomes: ["Passed the freeCodeCamp test suite with added custom sections."],
-    links: [{ label: "CodePen", href: "https://codepen.io/yadbro/full/ExQarJx" }],
+    outcomes: [
+      "Passed the freeCodeCamp test suite with added custom sections.",
+    ],
+    links: [
+      { label: "CodePen", href: "https://codepen.io/yadbro/full/ExQarJx" },
+    ],
     image: {
       src: "/assets/images/portfolio/jewel.jpg",
       width: 800,
@@ -326,8 +332,12 @@ export const projects: Project[] = [
       "freeCodeCamp challenge: build a technical documentation page without any framework.",
     role: "Frontend Developer (static task).",
     stack: ["HTML", "CSS", "JavaScript"],
-    outcomes: ["Responsive documentation layout passing the freeCodeCamp tests."],
-    links: [{ label: "CodePen", href: "https://codepen.io/yadbro/full/NWyPyMY" }],
+    outcomes: [
+      "Responsive documentation layout passing the freeCodeCamp tests.",
+    ],
+    links: [
+      { label: "CodePen", href: "https://codepen.io/yadbro/full/NWyPyMY" },
+    ],
     image: {
       src: "/assets/images/portfolio/css-layout.png",
       width: 1268,

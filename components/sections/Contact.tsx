@@ -110,7 +110,7 @@ export default function Contact() {
               <div className="rounded-xl border border-accent/25 bg-accent/5 p-4 text-xs leading-relaxed text-muted">
                 <p className="font-mono text-accent">availability.status</p>
                 <p className="mt-1 text-foreground">
-                  {profile.status} — web, mobile, and full-stack software engineering roles.
+                  {profile.status} · web, mobile, and full-stack software engineering roles.
                 </p>
               </div>
             </SpotlightCard>
