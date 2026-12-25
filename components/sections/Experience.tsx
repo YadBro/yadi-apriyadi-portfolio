@@ -110,7 +110,7 @@ export default function Experience() {
           index="02"
           label="Experience"
           title="Where I've shipped production software."
-          description="Software houses, client engagements, and a logistics business — from UAT sessions in Jakarta to owning internal systems end to end."
+          description="Software houses, client engagements, and a logistics business from UAT sessions in Jakarta to owning internal systems end to end."
         />
 
         <div ref={timelineRef} className="relative">
